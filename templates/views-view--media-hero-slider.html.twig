@@ -22,16 +22,14 @@
  * @ingroup themeable
  */
 #}
-{%
-  include active_theme ~ ":media-hero-slider" with {
-    attributes: attributes,
-    css_name: css_name,
-    css_class: css_class,
-    rows: rows,
-    empty: empty,
-    title: title,
-    title_prefix: title_prefix,
-    title_suffix: title_suffix,
-    dom_id: dom_id
-  }
-%}
+{{ include(active_theme ~ ':media-hero-slider', {
+  attributes,
+  css_name,
+  css_class,
+  rows,
+  empty,
+  title,
+  title_prefix,
+  title_suffix,
+  dom_id,
+}) }}
